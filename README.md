@@ -33,8 +33,6 @@ Waiting for IQ means the analyzer has no usable samples yet. Check Play and Enab
 
 ## 2. Side panel and mini spectrum
 
-![SDR# 8063 kHz](side-8063-v1.0.18.png)
-
 ### Reading the axes
 
 The dashed 0 kHz line marks the VFO. The nearest grid lines are a quarter of the IQ rate away. At 48 kS/s they read −12 and +12 kHz. With the VFO at 8063 kHz, they correspond to 8051 and 8075 kHz.
@@ -57,8 +55,6 @@ _Side panel from v1.0.18_
 | BW at −6 / −20 dB | Span including the outermost bins above the threshold. Fading and adjacent signals affect this value. |
 
 ## 3. Waveform and timing
-
-![SDR# 9365 kHz](side-9365-v1.0.18.png)
 
 ### Continuous sweep or pulse?
 
